@@ -11,6 +11,10 @@
 	<groupId>com.KoreaIT.yhw.demo</groupId>
 	<artifactId>SSMA_homepage</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
+	
+	<!-- 1. 패키징 방식을 jar에서 war로 변경 -->
+	<packaging>war</packaging>
+
 	<name>SSMA_homepage</name>
 	<description>Demo project for Spring Boot</description>
 	<url/>
@@ -37,6 +41,13 @@
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-web</artifactId>
+		</dependency>
+
+		<!-- 2. 외부 톰캣과 충돌 방지를 위한 내장 톰캣 scope provided 설정 -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-tomcat</artifactId>
+			<scope>provided</scope>
 		</dependency>
 
 		<dependency>
